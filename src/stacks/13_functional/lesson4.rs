@@ -3,8 +3,6 @@
 //! Iterator tùy chỉnh cần cung cấp `next`; sau đó các adapter tiêu chuẩn như
 //! `collect`, `filter`, `skip` hoạt động tự động. Ví dụ: `Counter::new(3).collect::<Vec<_>>()`.
 
-use std::usize;
-
 #[derive(Debug, Clone)]
 pub struct Counter {
     next: usize,
