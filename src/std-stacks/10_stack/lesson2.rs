@@ -1,6 +1,6 @@
 //! Lesson 2 — Ứng dụng stack: chuyển hệ cơ số, kiểm tra palindrome, lịch sử undo/redo.
 
-use crate::stacks::stack::lesson1::Stack;
+use crate::std_stacks::stack::lesson1::Stack;
 
 /// Bài 2.1: chuyển số thập phân sang hệ cơ số `base` (2–16).
 ///

@@ -3,7 +3,7 @@
 //! Khi gặp số thì push; gặp toán tử thì pop toán hạng phải trước, toán hạng trái
 //! sau. Bài tập luyện stack, enum và Result.
 
-use crate::stacks::stack::lesson1::Stack;
+use crate::std_stacks::stack::lesson1::Stack;
 
 #[derive(Debug, PartialEq, Eq)]
 pub enum RpnError {
