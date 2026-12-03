@@ -1,0 +1,7 @@
+//! `rayon` — song song hoá iterator, string, scope và thread pool.
+pub mod lesson1;
+pub mod lesson2;
+pub mod lesson3;
+pub mod lesson4;
+pub mod lesson5;
+pub mod lesson6;

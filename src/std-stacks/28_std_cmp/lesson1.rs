@@ -39,7 +39,7 @@ mod tests {
 
         let mut empty: [i32; 0] = [];
         sort_desc(&mut empty);
-        assert_eq!(empty, []);
+        assert!(empty.is_empty());
     }
 
     #[test]
